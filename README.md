@@ -26,6 +26,8 @@
 
 [The Basics of Web Workers](http://www.html5rocks.com/en/tutorials/workers/basics/) (Eric Bidelman - Jul 26, 2010)
 
+[Web Workers: when and how to use them](https://html5advent.com/guides/web-workers) - A practical introduction to worker messages, transferable data, and trade-offs.
+
 
 ## Javascript Libraries
 
